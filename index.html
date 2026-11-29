@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Delfi Sunny — HR Coordinator, Recruitment Coordinator and HR Administrator in Dubai, UAE.">
+<title>Delfi Sunny | HR & Recruitment</title>
+<style>
+:root{--ink:#14283d;--ink2:#203b53;--cream:#f5f2eb;--paper:#fffefa;--gold:#c4a46a;--teal:#477c78;--muted:#6d7b83;--line:#d9dedb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 34px}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-family:Georgia,serif;font-size:20px;letter-spacing:.12em;font-weight:bold}.navlinks{display:flex;gap:27px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#586976}.navlinks a:hover{color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:78px 0 82px;min-height:600px}
+.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(58px,8vw,100px);line-height:.92;letter-spacing:-.055em;margin:22px 0 16px;font-weight:500}
+.role{font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--teal);max-width:540px}
+.intro{font-family:Georgia,serif;font-size:20px;line-height:1.55;color:#4e5d66;max-width:590px;margin:23px 0}
+.meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:22px 0 28px}.meta span{border-left:2px solid var(--gold);padding-left:10px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 20px;background:var(--ink);color:white;font-size:11px;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}.btn:hover{background:var(--teal);border-color:var(--teal)}.btn.outline{background:transparent;color:var(--ink)}
+.photo-wrap{position:relative;max-width:390px;justify-self:end;width:100%;padding:14px 14px 0 0}
+.photo-wrap:before{content:"";position:absolute;right:0;top:0;width:78%;height:88%;border:1px solid var(--gold)}
+.photo{display:block;position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;background:#eee;box-shadow:0 18px 50px #14283d20}
+.photo-caption{position:relative;text-align:right;margin-top:12px;font-family:Georgia,serif;font-style:italic;color:var(--muted);font-size:13px}
+.marquee{background:var(--ink);color:#f8f5ed;padding:23px 0;overflow:hidden;font-family:Georgia,serif;font-size:24px;letter-spacing:.09em;text-align:center}.marquee em{color:var(--gold);font-style:normal;padding:0 18px}
+section{padding:78px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}
+.num{font-size:10px;letter-spacing:.2em;color:var(--teal);font-weight:700}.section-head h2{font:500 clamp(34px,4vw,48px)/1.1 Georgia,serif;margin:8px 0 0}.section-note{max-width:400px;color:var(--muted);font-size:13px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px}.about-copy{font:19px/1.7 Georgia,serif;color:#485962}.focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.focus{background:var(--paper);padding:20px;border:1px solid var(--line);min-height:112px}.focus b{display:block;font:18px Georgia,serif;margin-bottom:7px}.focus small{font-size:11px;color:var(--muted)}
+.timeline{display:grid;gap:14px}.job{display:grid;grid-template-columns:245px 1fr;background:var(--paper);border:1px solid var(--line);padding:23px 25px;gap:30px}.job h3{font:20px Georgia,serif;margin:0 0 6px}.job .company{font-size:12px;color:var(--teal);font-weight:700}.job .date{font-size:11px;color:var(--muted);margin-top:7px}.job ul{margin:0;padding-left:18px;color:#52616a;font-size:13px}.job li{padding:3px 0}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.skill{padding:17px;background:var(--paper);border:1px solid var(--line);font-size:12px;font-weight:700}.skill span{display:block;color:var(--muted);font-weight:400;font-size:11px;margin-top:5px}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.edu{padding:24px;background:var(--paper);border:1px solid var(--line)}.edu h3{font:20px Georgia,serif;margin:0 0 7px}.edu p{margin:0;color:var(--muted);font-size:12px}
+.contact{background:var(--ink);color:#f7f4ed;padding:70px 0}.contact h2{font:500 clamp(40px,6vw,65px)/1 Georgia,serif;margin:12px 0 18px}.contact p{color:#d1d9dc;max-width:600px}.contact .details{display:flex;gap:25px;flex-wrap:wrap;margin:28px 0;font-size:13px}.contact .btn{background:var(--gold);border-color:var(--gold);color:var(--ink)}footer{padding:22px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between}
+@media(max-width:760px){.wrap{padding:0 20px}nav{height:auto;padding:20px 0;align-items:flex-start}.navlinks{display:none}.hero{grid-template-columns:1fr;gap:35px;padding:55px 0}.photo-wrap{justify-self:center;max-width:330px;grid-row:1}.about-grid,.job,.edu-grid{grid-template-columns:1fr}.section-head{display:block}.section-note{margin-top:12px}.skills{grid-template-columns:1fr 1fr}.job{gap:12px}.marquee{font-size:17px}section{padding:58px 0}footer{display:block}footer span{display:block;margin:4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#top">DELFI SUNNY</a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<main>
+<header class="hero" id="top">
+<div>
+<div class="kicker">People · Process · Progress</div>
+<h1>Hello,<br>I'm Delfi.</h1>
+<div class="role">HR Coordinator · Recruitment Coordinator · HR Administrator</div>
+<p class="intro">An HR and recruitment professional bringing nearly five years of US IT recruitment experience, alongside UAE-based employee documentation, attendance and operations coordination.</p>
+<div class="meta"><span>Dubai, UAE</span><span>Available to join immediately</span><span>UAE employment visa – transferable</span></div>
+<div class="actions"><a class="btn" href="#contact">Let's connect</a><a class="btn outline" href="assets/Delfi-Sunny-HR-Resume.pdf" download>Download resume</a></div>
+</div>
+<div class="photo-wrap"><img class="photo" src="assets/delfi-sunny.jpg" alt="Professional portrait of Delfi Sunny"><div class="photo-caption">Professional by purpose. People-focused by nature.</div></div>
+</header>
+</main>
+</div>
+<div class="marquee">PEOPLE <em>✦</em> TRUST <em>✦</em> FOLLOW-THROUGH <em>✦</em> PROGRESS</div>
+<div class="wrap">
+<section id="about">
+<div class="section-head"><div><div class="num">01 / ABOUT</div><h2>Professional profile</h2></div><div class="section-note">A strong foundation in recruitment, people coordination and administrative operations.</div></div>
+<div class="about-grid">
+<div class="about-copy">My experience spans US IT recruitment, UAE technical operations and administration, and computer education. I have coordinated candidate sourcing and screening, interviews, recruitment documentation, timesheet administration, employee records, attendance and visa-related paperwork. I work closely with candidates, clients, vendors and internal teams, with a practical, organised approach to follow-up and documentation.</div>
+<div class="focus-grid">
+<div class="focus"><b>Recruitment support</b><small>Sourcing, screening, shortlisting and interview coordination</small></div>
+<div class="focus"><b>People coordination</b><small>Candidate, employee, client and stakeholder communication</small></div>
+<div class="focus"><b>HR administration</b><small>Employee files, attendance and employment documentation</small></div>
+<div class="focus"><b>Operational support</b><small>Manpower records, company documents and coordination</small></div>
+</div>
+</div>
+</section>
+<section id="experience">
+<div class="section-head"><div><div class="num">02 / EXPERIENCE</div><h2>Professional journey</h2></div><div class="section-note">Experience across recruitment, HR administration, operations and education.</div></div>
+<div class="timeline">
+<article class="job"><div><h3>Telecommunication Assistant – Operations & Administration</h3><div class="company">HRANTE Technical Works LLC · Dubai, UAE</div><div class="date">Jul 2026 – Nov 2026</div></div><ul>
+<li>Maintained employee records, attendance information and manpower documentation.</li>
+<li>Coordinated employee documentation, including ILOE, WPP, passport release, vacation forms and visa cancellation paperwork.</li>
+<li>Assisted with labour accommodation coordination, employee salary card applications and ticket bookings.</li>
+<li>Coordinated applications and renewals for company licences, establishment cards, Ejari and other company documents.</li>
+<li>Supported recruitment, manpower and operational coordination through documentation and communication with internal teams.</li>
+<li>Assisted with compliance-related records, ISO documentation and inspection preparation.</li>
+</ul></article>
+<article class="job"><div><h3>Office Automation & Programming Faculty</h3><div class="company">Sree Sankaracharya Computer Centre · Kerala, India</div><div class="date">Jun 2025 – Jun 2026</div></div><ul>
+<li>Conducted training in Microsoft Office applications, computer fundamentals and programming.</li>
+<li>Prepared lesson plans, learning materials, assessments and student progress records.</li>
+<li>Coordinated classroom activities, student assessments and administrative documentation.</li>
+<li>Guided students in practical exercises, programming projects and placement preparation.</li>
+</ul></article>
+<article class="job"><div><h3>US IT Recruiter / HR Coordinator</h3><div class="company">AP Recruiters and Associates · Florida, USA</div><div class="date">Mar 2020 – Feb 2025</div></div><ul>
+<li>Managed recruitment activities including candidate sourcing, screening, shortlisting, interview coordination and follow-up.</li>
+<li>Coordinated recruitment processes for assigned positions and maintained communication with candidates, clients and internal teams.</li>
+<li>Maintained timesheet records and supported related administration, employment verification, background checks and pre-employment documentation.</li>
+<li>Used LinkedIn, Indeed, Dice, Monster, CareerBuilder and Resume Library for candidate sourcing.</li>
+<li>Applied Boolean searches, Google search strings, LinkedIn sourcing and other candidate identification techniques.</li>
+<li>Supported candidate negotiations, recruitment documentation, hiring coordination, email campaigns and job advertisements.</li>
+</ul></article>
+<article class="job"><div><h3>Computer Instructor</h3><div class="company">St. Mary's High School · Punjab, India</div><div class="date">Feb 2019 – Feb 2020</div></div><ul>
+<li>Delivered computer education and practical training in Microsoft Office, programming fundamentals and databases.</li>
+<li>Prepared learning materials, assignments, tests and student progress reports.</li>
+<li>Coordinated classroom activities and supported students in practical learning.</li>
+</ul></article>
+</div>
+</section>
+<section id="skills">
+<div class="section-head"><div><div class="num">03 / STRENGTHS</div><h2>Skills & tools</h2></div><div class="section-note">Core capabilities and systems used across recruitment and administration.</div></div>
+<div class="skills">
+<div class="skill">Recruitment coordination<span>Talent acquisition and recruitment lifecycle support</span></div>
+<div class="skill">Candidate sourcing<span>Screening, shortlisting and Boolean search</span></div>
+<div class="skill">Interview coordination<span>Scheduling, candidate follow-up and hiring support</span></div>
+<div class="skill">HR documentation<span>Employee records and employment verification</span></div>
+<div class="skill">Timesheet administration<span>Timesheet records and related coordination</span></div>
+<div class="skill">Attendance administration<span>Attendance, leave and manpower records</span></div>
+<div class="skill">Communication<span>Candidate, client, vendor and team liaison</span></div>
+<div class="skill">Office administration<span>Company documentation and operational support</span></div>
+<div class="skill">Recruitment platforms<span>LinkedIn, Indeed, Dice, Monster, CareerBuilder</span></div>
+<div class="skill">ATS & client portals<span>Vincere, Ceipal and client portals</span></div>
+<div class="skill">Microsoft Office<span>Word, Excel, PowerPoint and Outlook</span></div>
+<div class="skill">Additional tools<span>Power BI, data entry and documentation</span></div>
+</div>
+<p style="font-size:12px;color:var(--muted);margin-top:18px">UAE Labour Law: theoretical understanding of MOHRE regulations, employment contracts, leave policies and employee entitlements.</p>
+</section>
+<section id="education">
+<div class="section-head"><div><div class="num">04 / EDUCATION</div><h2>Education & languages</h2></div></div>
+<div class="edu-grid">
+<div class="edu"><h3>B.Tech – Electronics & Communication Engineering</h3><p>Mahatma Gandhi University · 2018</p></div>
+<div class="edu"><h3>Higher Secondary Education</h3><p>Kerala Board · 2014</p></div>
+<div class="edu"><h3>SSLC</h3><p>Gujarat Board · 2012</p></div>
+<div class="edu"><h3>Languages</h3><p>English · Hindi · Malayalam · Gujarati · Punjabi</p></div>
+</div>
+</section>
+</div>
+<div class="contact" id="contact"><div class="wrap">
+<div class="num" style="color:var(--gold)">05 / CONTACT</div><h2>Let's start<br>a conversation.</h2>
+<p>I welcome opportunities in HR coordination, recruitment coordination and HR administration where I can contribute my recruitment background, documentation skills and UAE operations experience.</p>
+<div class="details"><span>☎ +971 56 383 9684</span><span>✉ delfisunny198@gmail.com</span><span>Dubai, United Arab Emirates</span></div>
+<div class="actions"><a class="btn" href="mailto:delfisunny198@gmail.com">Email Delfi</a><a class="btn outline" style="border-color:#d1d9dc;color:#f7f4ed" href="https://linkedin.com/in/delfi-sunny" target="_blank" rel="noopener">LinkedIn profile</a><a class="btn outline" style="border-color:#d1d9dc;color:#f7f4ed" href="assets/Delfi-Sunny-HR-Resume.pdf" download>Download resume</a></div>
+</div></div>
+<div class="wrap"><footer><span>© 2026 DELFI SUNNY</span><span>PEOPLE / SERVICE / PROGRESS</span></footer></div>
+</body>
+</html>
